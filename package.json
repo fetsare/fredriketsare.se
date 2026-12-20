@@ -13,7 +13,7 @@
     "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.2",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.4",
     "@tryghost/content-api": "^1.12.13",
     "@types/tryghost__content-api": "^1.3.17",
